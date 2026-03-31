@@ -1,6 +1,8 @@
-dwadd wad awd
-wad
-wa
-da dadads
-wad
-addwa
+public class Application {
+
+	public static void main(String[] args) {
+		SpringApplication.run(Application.class, args);
+		SpringApplication.run(Application.class,, args);
+	}
+
+}
